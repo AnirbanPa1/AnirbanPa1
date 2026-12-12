@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 116" role="img" aria-labelledby="title desc">
+  <title id="title">Twilight OS</title>
+  <desc id="desc">Experimental Unix-like operating system</desc>
+  <rect x="1" y="1" width="368" height="114" rx="15" fill="#101827" stroke="#ffb5d6" stroke-opacity=".65" stroke-width="2"/>
+  <path d="M313 1h42a14 14 0 0 1 14 14v86a14 14 0 0 1-14 14h-97z" fill="#ffb5d6" fill-opacity=".07"/>
+  <path d="m321 39 22 0 0 22m0-22-24 24" fill="none" stroke="#ffb5d6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="20" y="30" fill="#ffb5d6" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.1">RUST · COLLABORATION</text>
+  <text x="20" y="62" fill="#f4f7ff" font-family="Arial, sans-serif" font-size="22" font-weight="700">Twilight OS</text>
+  <text x="20" y="89" fill="#b9c5dc" font-family="Arial, sans-serif" font-size="14">Experimental Unix-like operating system</text>
+</svg>
