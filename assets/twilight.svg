@@ -1,10 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 116" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 370 139" role="img" aria-labelledby="title desc">
   <title id="title">Twilight OS</title>
-  <desc id="desc">Experimental Unix-like operating system</desc>
-  <rect x="1" y="1" width="368" height="114" rx="15" fill="#101827" stroke="#ffb5d6" stroke-opacity=".65" stroke-width="2"/>
-  <path d="M313 1h42a14 14 0 0 1 14 14v86a14 14 0 0 1-14 14h-97z" fill="#ffb5d6" fill-opacity=".07"/>
-  <path d="m321 39 22 0 0 22m0-22-24 24" fill="none" stroke="#ffb5d6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="20" y="30" fill="#ffb5d6" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.1">RUST · COLLABORATION</text>
-  <text x="20" y="62" fill="#f4f7ff" font-family="Arial, sans-serif" font-size="22" font-weight="700">Twilight OS</text>
-  <text x="20" y="89" fill="#b9c5dc" font-family="Arial, sans-serif" font-size="14">Experimental Unix-like operating system</text>
+  <desc id="desc">Experimental Unix-like operating system. Rust.</desc>
+  <defs>
+    <linearGradient id="foil" x2="100%" y2="100%">
+      <stop stop-color="#A27BFF"/><stop offset=".43" stop-color="#5DE8F6"/><stop offset=".72" stop-color="#57E6AA"/><stop offset="1" stop-color="#F4A3CB"/>
+    </linearGradient>
+    <linearGradient id="shade" x2="100%" y2="100%">
+      <stop stop-color="#151527"/><stop offset="1" stop-color="#0D101C"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: Arial, sans-serif; fill: #F7F5FF; }
+    .mono { font-family: Consolas, "Courier New", monospace; }
+    .label { font-family: Consolas, "Courier New", monospace; font-size: 13px; font-weight: 700; letter-spacing: 1.8px; fill: #8CE7F5; }
+    .quiet { fill: #B9B9D2; }
+    
+  </style>
+  <rect x="1.5" y="1.5" width="367" height="136" rx="17" fill="url(#shade)" stroke="url(#foil)" stroke-width="3"/>
+  <text x="22" y="34" class="label">PROJECT</text>
+  <text x="22" y="67" font-size="24" font-weight="700">Twilight OS</text>
+  <text x="22" y="94" class="quiet" font-size="15">Experimental Unix-like operating system</text>
+  <circle cx="26" cy="116" r="4" fill="#70DCEC"/>
+  <text x="39" y="120" class="mono quiet" font-size="13">Rust</text>
+  <path d="M327 34h17v17m0-17-20 20" fill="none" stroke="#83DCEB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

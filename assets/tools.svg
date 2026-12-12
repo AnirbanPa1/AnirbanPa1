@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 760 171" role="img" aria-labelledby="title desc">
+  <title id="title">Languages and tools</title>
+  <desc id="desc">Java, TypeScript, C, Python, JavaScript, Jupyter Notebook</desc>
+  <defs>
+    <linearGradient id="foil" x2="100%" y2="100%">
+      <stop stop-color="#A27BFF"/><stop offset=".43" stop-color="#5DE8F6"/><stop offset=".72" stop-color="#57E6AA"/><stop offset="1" stop-color="#F4A3CB"/>
+    </linearGradient>
+    <linearGradient id="shade" x2="100%" y2="100%">
+      <stop stop-color="#151527"/><stop offset="1" stop-color="#0D101C"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font-family: Arial, sans-serif; fill: #F7F5FF; }
+    .mono { font-family: Consolas, "Courier New", monospace; }
+    .label { font-family: Consolas, "Courier New", monospace; font-size: 13px; font-weight: 700; letter-spacing: 1.8px; fill: #8CE7F5; }
+    .quiet { fill: #B9B9D2; }
+    
+  </style>
+  <rect x="1.5" y="1.5" width="757" height="168" rx="20" fill="url(#shade)" stroke="url(#foil)" stroke-width="3"/>
+  <text x="27" y="39" class="label">LANGUAGES &amp; TOOLS</text>
+  <rect x="27" y="57" width="225" height="40" rx="8" fill="#191C30" stroke="#30334F"/>
+  <circle cx="44" cy="77" r="4" fill="#FFCA86"/>
+  <text x="58" y="83" font-size="17" font-weight="700">Java</text>
+  <rect x="266" y="57" width="225" height="40" rx="8" fill="#191C30" stroke="#30334F"/>
+  <circle cx="283" cy="77" r="4" fill="#8BC3FF"/>
+  <text x="297" y="83" font-size="17" font-weight="700">TypeScript</text>
+  <rect x="505" y="57" width="225" height="40" rx="8" fill="#191C30" stroke="#30334F"/>
+  <circle cx="522" cy="77" r="4" fill="#CCC2FF"/>
+  <text x="536" y="83" font-size="17" font-weight="700">C</text>
+  <rect x="27" y="107" width="225" height="40" rx="8" fill="#191C30" stroke="#30334F"/>
+  <circle cx="44" cy="127" r="4" fill="#F1DE8F"/>
+  <text x="58" y="133" font-size="17" font-weight="700">Python</text>
+  <rect x="266" y="107" width="225" height="40" rx="8" fill="#191C30" stroke="#30334F"/>
+  <circle cx="283" cy="127" r="4" fill="#E9EA91"/>
+  <text x="297" y="133" font-size="17" font-weight="700">JavaScript</text>
+  <rect x="505" y="107" width="225" height="40" rx="8" fill="#191C30" stroke="#30334F"/>
+  <circle cx="522" cy="127" r="4" fill="#FFA984"/>
+  <text x="536" y="133" font-size="17" font-weight="700">Jupyter Notebook</text>
+</svg>
