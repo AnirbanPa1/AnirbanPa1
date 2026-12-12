@@ -4,6 +4,8 @@
   <a href="https://github.com/AnirbanPa1/Wormhole"><img src="assets/banner.svg" width="480" alt="Building Wormhole"></a>
 </p>
 
+<p align="center"><a href="https://anirban-pal-portfolio.vercel.app/"><strong>View my portfolio</strong></a></p>
+
 ## About me
 
 I’m a Java and TypeScript developer working on [Wormhole](https://github.com/AnirbanPa1/Wormhole). On the side, I explore databases, operating systems, and game development.
