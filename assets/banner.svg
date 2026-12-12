@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 176" role="img" aria-labelledby="title description">
+  <title id="title">Building Wormhole</title>
+  <desc id="description">An animated terminal-style banner for Anirban Pal.</desc>
+  <defs>
+    <linearGradient id="frame" x2="100%" y2="100%">
+      <stop stop-color="#9b77ff"/>
+      <stop offset=".55" stop-color="#65def7"/>
+      <stop offset="1" stop-color="#66e6ad"/>
+    </linearGradient>
+    <radialGradient id="surface" cx=".82" cy=".28" r=".85">
+      <stop stop-color="#1d2442"/>
+      <stop offset="1" stop-color="#101521"/>
+    </radialGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#a7baff" opacity=".18"/>
+    </pattern>
+    <clipPath id="panel"><rect x="2" y="2" width="756" height="172" rx="19"/></clipPath>
+  </defs>
+  <style>
+    .node { transform-origin: 615px 88px; animation: orbit 10s linear infinite; }
+    .cursor { animation: blink 1.25s step-end infinite; }
+    @keyframes orbit { to { transform: rotate(360deg); } }
+    @keyframes blink { 50% { opacity: .09; } }
+    @media (prefers-reduced-motion: reduce) { .node, .cursor { animation: none; } }
+  </style>
+  <rect x="2" y="2" width="756" height="172" rx="19" fill="url(#surface)" stroke="url(#frame)" stroke-width="2"/>
+  <path d="M484 0H760V176H432Z" fill="url(#dots)" clip-path="url(#panel)"/>
+  <g fill="none" stroke="#6cdcf3">
+    <circle cx="615" cy="88" r="53" opacity=".35" stroke-dasharray="2 5"/>
+    <circle cx="615" cy="88" r="35" opacity=".3"/>
+    <path d="M592 81l13 8-13 8m20 0h22" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <circle class="node" cx="668" cy="88" r="4" fill="#8fe3f8"/>
+  <text x="32" y="49" fill="#aebddd" font-family="Consolas, monospace" font-size="16">@AnirbanPa1</text>
+  <text x="30" y="98" fill="#f4f7ff" font-family="Arial, sans-serif" font-size="38" font-weight="700">Building Wormhole</text>
+  <rect class="cursor" x="390" y="74" width="13" height="27" rx="2" fill="#73e5b4"/>
+  <text x="32" y="137" fill="#c3cfe8" font-family="Consolas, monospace" font-size="17">Java · TypeScript · Systems projects</text>
+</svg>
